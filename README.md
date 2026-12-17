@@ -108,7 +108,7 @@ After startup:
 ```bash
 curl -s -X POST http://localhost:8000/api/auth/login/ \
   -H 'Content-Type: application/json' \
-  -d '{"username":"alex","password":"Demo!Employee123"}'
+  -d '{"username":"alex","password":"12345678"}'
 ```
 
 Use the returned `access` token:
@@ -206,6 +206,8 @@ docker compose up --build
 
 ## Delivery evidence
 
-- Task board: [docs/task-board.md](docs/task-board.md)
-- Tracker history: [dated task board](docs/task-board.md) and [repository commit history](https://github.com/dfj432f/grubbs-leave-management/commits/main/)
-- Pull requests: [#3 assessment evidence and QA documentation](https://github.com/dfj432f/grubbs-leave-management/pull/3), [#2 technical delivery](https://github.com/dfj432f/grubbs-leave-management/pull/2), and [#1 delivery documentation](https://github.com/dfj432f/grubbs-leave-management/pull/1)
+Frontend: `http://localhost:3000`
+- Backend : `http://localhost:8000/api/`
+- web: `https://grubbs-leave-web.onrender.com/dashboard`
+- webApi : `https://grubbs-leave-api.onrender.com/api/`
+
