@@ -208,4 +208,4 @@ docker compose up --build
 
 - Task board: [docs/task-board.md](docs/task-board.md)
 - Tracker history: [dated task board](docs/task-board.md) and [repository commit history](https://github.com/dfj432f/grubbs-leave-management/commits/main/)
-- Pull requests: [#2 technical delivery](https://github.com/dfj432f/grubbs-leave-management/pull/2) and [#1 delivery documentation](https://github.com/dfj432f/grubbs-leave-management/pull/1)
+- Pull requests: [#3 assessment evidence and QA documentation](https://github.com/dfj432f/grubbs-leave-management/pull/3), [#2 technical delivery](https://github.com/dfj432f/grubbs-leave-management/pull/2), and [#1 delivery documentation](https://github.com/dfj432f/grubbs-leave-management/pull/1)
