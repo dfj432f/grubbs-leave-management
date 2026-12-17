@@ -88,9 +88,9 @@ Seeded demo accounts:
 
 | Role | Username | Password |
 |---|---|---|
+| Employee | `alexi` | `12345678` |
 | Employee | `alex` | `Demo!Employee123` |
-| Employee | `sam` | `Demo!Employee123` |
-| HR | `hr` | `Demo!Hr123` |
+| HR | `hr-admin-20261217-2100` | `sewnix-raQsij-4wenqu` |
 
 These are synthetic assessment credentials. The seed is repeatable and resets passwords without recreating existing users or their leave history. HR account removal deactivates the account instead of deleting it, preserving leave and review history while preventing login.
 
@@ -134,8 +134,8 @@ Profile pictures are uploaded with authenticated `PUT /api/auth/profile-picture/
 | Invalid date range | POST end date before start date | Backend 400 validation; no row created | Response: `{"end_date":["End date must be on or after start date."]}`, HTTP 400 | Pass |
 | Past date | POST start date before today | Backend 400 validation | Response: `{"start_date":["Start date cannot be in the past."]}`, HTTP 400 | Pass |
 | Overlapping request | Submit 10-12 Feb 2027 after existing 10-11 Feb pending/approved leave | Backend 400 overlapping-dates validation | HTTP 400 with existing-pending-or-approved overlap message | Pass |
-| Employee ownership | Sign in `alex`, list leave requests | Only Alex requests returned | Alex list returned only Alex records; Sam list returned only Sam record | Pass |
-| Employee direct list | Sign in `sam`, list known Alex/own endpoints | Sam cannot read Alex data | Sam's list contained only Sam's approved record | Pass |
+| Employee ownership | Sign in `alex`, list leave requests | Only Alex requests returned | Alex list returned only Alex records; alexi list returned only alexi record | Pass |
+| Employee direct list | Sign in `alexi`, list known Alex/own endpoints | alexi cannot read Alex data | alexi's list contained only alexi's approved record | Pass |
 | HR-only decision | Sign in employee `alex`, POST a `decide` endpoint | 403 permission denied | Response: permission denied, HTTP 403 | Pass |
 | HR-only create | Sign in HR, POST a leave request | 403 permission denied | Response: permission denied, HTTP 403 | Pass |
 | Double decision | Approve a pending request, then POST reject on it | 409 conflict; original decision remains | HTTP 409 detail: already reviewed; original approval remained | Pass |
