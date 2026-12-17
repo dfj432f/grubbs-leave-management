@@ -103,8 +103,7 @@ Useful URLs:
 
 - Live deplyment: ` https://grubbs-leave-web.onrender.com` 
 - API directory: `https://grubbs-leave-api.onrender.com/api/`
-  -Render is the hosting platform; it runs the frontend, the Django REST API, and the PostgreSQL database as separate services. Users sign in through the website; the API serves the website, and the API reads/writes the database. Don’t publish database connection strings or passwords.
-
+  -Render is the hosting platform; it runs the frontend, the Django REST API, and the PostgreSQL database as separate services. Users sign in through the website; the API serves the website, and the API reads/writes the database. 
 
 After startup:
 
