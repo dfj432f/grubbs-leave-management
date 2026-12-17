@@ -101,7 +101,10 @@ Useful URLs:
 - API route definitions: `backend/leave/urls.py`
 - PostgreSQL: `localhost:5432` only inside Compose; database credentials come from `.env`
 
-## Direct API verification
+- Live deplyment: ` https://grubbs-leave-web.onrender.com` 
+- API directory: `https://grubbs-leave-api.onrender.com/api/`
+  -Render is the hosting platform; it runs the frontend, the Django REST API, and the PostgreSQL database as separate services. Users sign in through the website; the API serves the website, and the API reads/writes the database. Don’t publish database connection strings or passwords.
+
 
 After startup:
 
@@ -202,12 +205,6 @@ docker compose up --build
 
 - Approximate effort: implementation and documented verification are complete; planning and progress are recorded in the dated task board and repository history.
 - Tools: GitHub Copilot coding agent for architecture, implementation, Docker setup, and README evidence structure.
-- Contributions: AI assisted with the initial code and documentation. The QA table records observed behavior, including untested cases and remaining limitations.
+- Contributions: AI assisted with the initial code,debugs,clarification plus formating.  
 
-## Delivery evidence
-
-Frontend: `http://localhost:3000`
-- Backend : `http://localhost:8000/api/`
-- web: `https://grubbs-leave-web.onrender.com/dashboard`
-- webApi : `https://grubbs-leave-api.onrender.com/api/`
 
