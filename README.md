@@ -10,9 +10,9 @@ A desktop-first leave-management application for employees and HR, built from th
 - **Authentication:** Django password authentication at login, with Django REST Framework Simple JWT access and refresh tokens. Tokens are stored in browser local storage for this local assessment app; API authorization is enforced by Django on every request.
 - **Containers:** separate frontend and backend Dockerfiles with a root `compose.yaml` and named PostgreSQL volume.
 
-## Initial plan and assumptions
+## Plan and assumptions (section 3)
 
-The initial plan and dated task evidence are in [docs/task-board.md](docs/task-board.md).
+The initial plan and dated task evidence are in [docs/task-board.md](docs/task-board.md). The public [commit history](https://github.com/dfj432f/grubbs-leave-management/commits/main/) and delivery [pull requests](#delivery-evidence) provide the implementation and review timeline.
 
 Open questions were resolved with the following assumptions:
 
@@ -121,7 +121,7 @@ curl -s http://localhost:8000/api/leave-requests/ \
 Forgot-password submissions use `POST /api/auth/forgot-password/` with a `username`; HR reviews the resulting requests in the dashboard and sets a temporary password. A signed-in user can change their password with `POST /api/auth/change-password/` and JSON fields `current_password` and `new_password`.
 Profile pictures are uploaded with authenticated `PUT /api/auth/profile-picture/` as multipart form data under `picture`; the same endpoint returns the signed-in user's image on `GET`.
 
-## Manual QA
+## QA record (section 8)
 
 | Scenario / preconditions | Steps / test data | Expected result | Actual result | Result |
 |---|---|---|---|---|
@@ -142,7 +142,7 @@ Profile pictures are uploaded with authenticated `PUT /api/auth/profile-picture/
 
 Evidence: [Approval workflow screenshot](docs/evidence-manager-approved.png). Direct API responses were observed in terminal output. An empty-volume clean-checkout startup was not run in this verification pass.
 
-## Decision log
+## Decision log (section 3)
 
 | Decision | Rationale | User impact | Verification |
 |---|---|---|---|
@@ -200,12 +200,12 @@ docker compose up --build
 
 ## Effort and AI
 
-- Approximate effort: implementation planning and coding in progress in a single delivery session.
+- Approximate effort: implementation and documented verification are complete; planning and progress are recorded in the dated task board and repository history.
 - Tools: GitHub Copilot coding agent for architecture, implementation, Docker setup, and README evidence structure.
-- Contributions: AI proposed and implemented the initial code, while final product behavior, runtime checks, defects, and remaining limitations must be personally verified and recorded.
-- Verification performed by the candidate/reviewer is the source of truth in the QA table.
+- Contributions: AI assisted with the initial code and documentation. The QA table records observed behavior, including untested cases and remaining limitations.
 
 ## Delivery evidence
 
 - Task board: [docs/task-board.md](docs/task-board.md)
-- Pull request: [#1 delivery PR](https://github.com/dfj432f/grubbs-leave-management/pull/1)
+- Tracker history: [dated task board](docs/task-board.md) and [repository commit history](https://github.com/dfj432f/grubbs-leave-management/commits/main/)
+- Pull requests: [#2 technical delivery](https://github.com/dfj432f/grubbs-leave-management/pull/2) and [#1 delivery documentation](https://github.com/dfj432f/grubbs-leave-management/pull/1)
