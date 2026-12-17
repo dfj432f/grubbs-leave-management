@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Grubbs Leave",
-  description: "Employee leave requests and manager decisions",
+  description: "Employee leave requests and HR decisions",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
